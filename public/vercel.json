@@ -1,0 +1,14 @@
+{
+  "buildCommand": "npm install && mkdir -p public/baremux public/epoxy && cp -r node_modules/@mercuryworkshop/bare-mux/dist/* public/baremux/ && cp -r node_modules/@mercuryworkshop/epoxy-transport/dist/* public/epoxy/ && cp node_modules/@titaniumnetwork-dev/ultraviolet/dist/uv.bundle.js node_modules/@titaniumnetwork-dev/ultraviolet/dist/uv.handler.js node_modules/@titaniumnetwork-dev/ultraviolet/dist/uv.client.js node_modules/@titaniumnetwork-dev/ultraviolet/dist/uv.sw.js public/uv/",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Frame-Options", "value": "ALLOWALL" },
+        { "key": "Content-Security-Policy", "value": "frame-ancestors *" }
+      ]
+    }
+  ]
+}
+
